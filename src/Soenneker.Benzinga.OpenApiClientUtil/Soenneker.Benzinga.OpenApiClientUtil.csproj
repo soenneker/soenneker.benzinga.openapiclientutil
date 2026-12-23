@@ -16,7 +16,7 @@
         <AssemblyName>Soenneker.Benzinga.OpenApiClientUtil</AssemblyName>
         <PackageId>Soenneker.Benzinga.OpenApiClientUtil</PackageId>
         <PackageTags>benzinga openapiclientutil finance market-data openapi kiota client util singleton benzingaopenapiclientutil csharp dotnet c# .net</PackageTags>
-        <Copyright>Copyright © 2026 Jake Soenneker</Copyright>
+        <Copyright>Copyright Â© 2026 Jake Soenneker</Copyright>
         <Authors>Jake Soenneker</Authors>
         <Company>https://soenneker.com</Company>
         <GenerateDocumentationFile>true</GenerateDocumentationFile>
