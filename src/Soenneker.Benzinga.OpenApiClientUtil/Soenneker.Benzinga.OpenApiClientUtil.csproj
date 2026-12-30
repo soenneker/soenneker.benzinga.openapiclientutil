@@ -49,6 +49,6 @@
         <PackageReference Include="Soenneker.Benzinga.HttpClients" Version="11.0.*" Condition="!Exists('../../../soenneker.benzinga.httpclients/src/Soenneker.Benzinga.HttpClients/Soenneker.Benzinga.HttpClients.csproj')" />
         <ProjectReference Include="../../../soenneker.benzinga.openapiclient/src/Soenneker.Benzinga.OpenApiClient/Soenneker.Benzinga.OpenApiClient.csproj" Condition="Exists('../../../soenneker.benzinga.openapiclient/src/Soenneker.Benzinga.OpenApiClient/Soenneker.Benzinga.OpenApiClient.csproj')" />
         <PackageReference Include="Soenneker.Benzinga.OpenApiClient" Version="11.0.*" Condition="!Exists('../../../soenneker.benzinga.openapiclient/src/Soenneker.Benzinga.OpenApiClient/Soenneker.Benzinga.OpenApiClient.csproj')" />
-        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.934" />
+        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.935" />
     </ItemGroup>
 </Project>
